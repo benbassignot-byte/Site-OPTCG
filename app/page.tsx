@@ -21,14 +21,20 @@ export default function Home() {
       <header className="hero">
         <nav className="nav container">
           <a className="logo" href="#top">OPTCG</a>
-          <a className="nav-contact" href="#contact">Contact</a>
+          <div className="nav-links">
+            <a href="#insert-tin">Insert pour tin</a>
+            <a className="nav-contact" href="#contact">Contact</a>
+          </div>
         </nav>
 
         <div className="hero-content container" id="top">
           <p className="eyebrow">CRÉATIONS 3D · ONE PIECE</p>
           <h1>Des accessoires<br />pour jouer.</h1>
           <p className="intro">Une boîte personnalisable selon tes envies.</p>
-          <a className="button" href="#personnalisation">Personnaliser</a>
+          <div className="hero-actions">
+            <a className="button" href="#personnalisation">Personnaliser</a>
+            <a className="button button-secondary" href="#insert-tin">Voir l’insert pour tin</a>
+          </div>
         </div>
       </header>
 
@@ -113,6 +119,25 @@ export default function Home() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="tin-section" id="insert-tin">
+        <div className="container">
+          <div className="tin-intro">
+            <div className="section-heading">
+              <p className="eyebrow">NOUVEAUTÉ · ACCESSOIRE DE JEU</p>
+              <h2>Un insert pour les nouvelles tins.</h2>
+              <p>Un rangement imprimé en 3D conçu pour organiser compteurs, jetons et dés directement dans la boîte métallique. La tin illustrée sert de présentation.</p>
+            </div>
+            <a className="tin-contact" href="#contact">Une question ? Contacte-moi <span>↗</span></a>
+          </div>
+          <div className="tin-gallery">
+            {["insert-tin-01.jpg", "insert-tin-02.jpg", "insert-tin-03.jpg", "insert-tin-04.jpg"].map((image, index) => (
+              <img key={image} src={imageUrl(image)} alt={`Insert de rangement violet pour tin One Piece — vue ${index + 1}`} loading="lazy" />
+            ))}
+          </div>
+          <p className="tin-note">Couleur présentée : violet. Pour les informations et la disponibilité, contacte-moi.</p>
         </div>
       </section>
 
