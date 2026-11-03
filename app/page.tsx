@@ -30,7 +30,7 @@ export default function Home() {
         <div className="hero-content container" id="top">
           <p className="eyebrow">CRÉATIONS 3D · ONE PIECE</p>
           <h1>Des accessoires<br />pour jouer.</h1>
-          <p className="intro">Une boîte personnalisable selon tes envies.</p>
+          <p className="intro">Des boîtes et accessoires imprimés en 3D pour tes parties.</p>
           <div className="hero-actions">
             <a className="button" href="#personnalisation">Personnaliser</a>
             <a className="button button-secondary" href="#insert-tin">Voir l’insert pour tin</a>
@@ -131,6 +131,13 @@ export default function Home() {
               <p>Un rangement imprimé en 3D conçu pour organiser compteurs, jetons et dés directement dans la boîte métallique. La tin illustrée sert de présentation.</p>
             </div>
             <a className="tin-contact" href="#contact">Une question ? Contacte-moi <span>↗</span></a>
+          </div>
+          <div className="tin-offer">
+            <div>
+              <h3>Insert complet</h3>
+              <p>14 jetons et 5 compteurs inclus</p>
+            </div>
+            <strong>15 €</strong>
           </div>
           <div className="tin-gallery">
             {["insert-tin-01.jpg", "insert-tin-02.jpg", "insert-tin-03.jpg", "insert-tin-04.jpg"].map((image, index) => (
