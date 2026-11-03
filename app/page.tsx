@@ -128,7 +128,7 @@ export default function Home() {
             <div className="section-heading">
               <p className="eyebrow">NOUVEAUTÉ · ACCESSOIRE DE JEU</p>
               <h2>Un insert pour les nouvelles tins.</h2>
-              <p>Un rangement imprimé en 3D conçu pour organiser compteurs, jetons et dés directement dans la boîte métallique. La tin illustrée sert de présentation.</p>
+              <p>Un rangement imprimé en 3D conçu pour organiser compteurs, jetons et dés directement dans la boîte métallique. La tin n’est pas comprise dans la commande.</p>
             </div>
             <a className="tin-contact" href="#contact">Une question ? Contacte-moi <span>↗</span></a>
           </div>
