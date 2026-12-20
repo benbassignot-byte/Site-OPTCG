@@ -29,6 +29,11 @@ h2 { margin-bottom: 14px; font-size: clamp(34px, 5vw, 58px); line-height: 1; let
 .color-preview { margin-top: 22px; }
 .color-preview > span { display: block; margin-bottom: 10px; color: #77736d; font-size: 11px; font-weight: 700; }
 .color-swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+.new-colors { margin-top: 20px; padding-top: 16px; border-top: 1px solid #e1dbd2; }
+.new-colors-label { display: block; margin-bottom: 10px; color: #77736d; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+.new-color-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 10px; margin: 0; padding: 0; list-style: none; }
+.new-color-list li { display: flex; align-items: center; gap: 7px; color: #4a4741; font-size: 11px; line-height: 1.25; }
+.new-color-dot { display: block; width: 16px; height: 16px; flex: 0 0 16px; border: 1px solid rgba(24, 24, 24, .16); border-radius: 50%; }
 .color-swatch { display: block; width: 24px; height: 24px; border: 1px solid rgba(24, 24, 24, .14); border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .15); transition: transform .18s ease; }
 .color-swatch:hover { transform: scale(1.35); }
 .glitter-swatch { background-color: #3d225f; background-image: radial-gradient(circle at 30% 30%, rgba(255,255,255,.75) 0 1px, transparent 1.5px), radial-gradient(circle at 70% 65%, rgba(255,255,255,.55) 0 1px, transparent 1.5px), radial-gradient(circle at 55% 20%, rgba(255,255,255,.4) 0 1px, transparent 1.5px); }
