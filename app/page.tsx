@@ -66,6 +66,17 @@ export default function Home() {
                 <span className="color-swatch" title="Rouge" aria-label="Rouge" style={{ background: "#bd2148" }} />
                 <span className="color-swatch" title="Rose" aria-label="Rose" style={{ background: "#e63b8d" }} />
               </div>
+              <div className="new-colors">
+                <span className="new-colors-label">NOUVELLES COULEURS DISPONIBLES</span>
+                <ul className="new-color-list">
+                  <li><span className="new-color-dot" style={{ background: "#f1d45c" }} /><span>Jaune citron</span></li>
+                  <li><span className="new-color-dot" style={{ background: "#e7a0b6" }} /><span>Rose Sakura</span></li>
+                  <li><span className="new-color-dot" style={{ background: "#129ce0" }} /><span>Cyan</span></li>
+                  <li><span className="new-color-dot" style={{ background: "#52636c" }} /><span>Bleu Gris</span></li>
+                  <li><span className="new-color-dot" style={{ background: "#a8e5e9" }} /><span>Bleu Glacé</span></li>
+                  <li><span className="new-color-dot" style={{ background: "#f0eee8" }} /><span>Blanc Ivoire</span></li>
+                </ul>
+              </div>
             </div>
           </article>
           <article className="custom-card">
