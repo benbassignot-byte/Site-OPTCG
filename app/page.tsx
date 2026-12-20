@@ -67,14 +67,14 @@ export default function Home() {
                 <span className="color-swatch" title="Rose" aria-label="Rose" style={{ background: "#e63b8d" }} />
               </div>
               <div className="new-colors">
-                <span className="new-colors-label">NOUVELLES COULEURS DISPONIBLES</span>
-                <ul className="new-color-list">
-                  <li><span className="new-color-dot" style={{ background: "#f1d45c" }} /><span>Jaune citron</span></li>
-                  <li><span className="new-color-dot" style={{ background: "#e7a0b6" }} /><span>Rose Sakura</span></li>
-                  <li><span className="new-color-dot" style={{ background: "#129ce0" }} /><span>Cyan</span></li>
-                  <li><span className="new-color-dot" style={{ background: "#52636c" }} /><span>Bleu Gris</span></li>
-                  <li><span className="new-color-dot" style={{ background: "#a8e5e9" }} /><span>Bleu Glacé</span></li>
-                  <li><span className="new-color-dot" style={{ background: "#f0eee8" }} /><span>Blanc Ivoire</span></li>
+                <span className="new-colors-label" style={{ display: "block", marginBottom: 10, color: "#77736d", fontSize: 10, fontWeight: 700, letterSpacing: ".1em" }}>NOUVELLES COULEURS DISPONIBLES</span>
+                <ul className="new-color-list" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "9px 10px", margin: 0, padding: 0, listStyle: "none" }}>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#f1d45c", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Jaune citron</span></li>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#e7a0b6", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Rose Sakura</span></li>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#129ce0", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Cyan</span></li>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#52636c", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Bleu Gris</span></li>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#a8e5e9", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Bleu Glacé</span></li>
+                  <li style={{ display: "flex", alignItems: "center", gap: 7, color: "#4a4741", fontSize: 11, lineHeight: 1.25 }}><span className="new-color-dot" style={{ display: "block", width: 16, height: 16, flex: "0 0 16px", background: "#f0eee8", border: "1px solid rgba(24, 24, 24, .16)", borderRadius: "50%" }} /><span>Blanc Ivoire</span></li>
                 </ul>
               </div>
             </div>
